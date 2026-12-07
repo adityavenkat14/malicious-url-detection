@@ -1,0 +1,300 @@
+{
+  "run_id": "urlnet_baseline__domain__seed2024",
+  "model": "urlnet_baseline",
+  "model_display": "A: URLNet (original, re-implemented)",
+  "split_name": "domain_seed2024",
+  "split_type": "domain",
+  "seed": 2024,
+  "evaluated_at_utc": "2026-12-03T16:07:57+00:00",
+  "n": {
+    "val": 15772,
+    "val_malicious": 2719,
+    "val_benign": 13053,
+    "test": 15877,
+    "test_malicious": 2827,
+    "test_benign": 13050
+  },
+  "threshold_free": {
+    "validation": {
+      "roc_auc": 0.9868128091918914,
+      "pr_auc": 0.937604142149435
+    },
+    "test": {
+      "roc_auc": 0.9787294655938156,
+      "pr_auc": 0.9163814163950833
+    }
+  },
+  "test_roc_tpr_at_fpr": {
+    "note": "threshold-free ROC summary as in the URLNet paper; NOT a deployable operating point because it reads thresholds off the test ROC",
+    "values": {
+      "0.0001": 0.029359745313052705,
+      "0.001": 0.13972408914043155,
+      "0.01": 0.7187831623629289,
+      "0.1": 0.9437566324725858
+    }
+  },
+  "operating_points": {
+    "default_0.5": {
+      "threshold": 0.5,
+      "rule": "fixed 0.5 (softmax/argmax default)",
+      "reliable": true,
+      "validation": {
+        "tp": 2603,
+        "fp": 1026,
+        "tn": 12027,
+        "fn": 116,
+        "n": 15772,
+        "accuracy": 0.9275932031448136,
+        "precision": 0.7172774869109948,
+        "recall": 0.9573372563442442,
+        "tpr": 0.9573372563442442,
+        "f1": 0.8201008191556395,
+        "fpr": 0.07860262008733625,
+        "tnr": 0.9213973799126638,
+        "fnr": 0.04266274365575579,
+        "balanced_accuracy": 0.939367318128454,
+        "mcc": 0.7886077415444117,
+        "fpr_ci95": [
+          0.07410879909514839,
+          0.08334440919069006
+        ],
+        "tpr_ci95": [
+          0.9490735865138146,
+          0.9643104311242293
+        ]
+      },
+      "test": {
+        "tp": 2608,
+        "fp": 1030,
+        "tn": 12020,
+        "fn": 219,
+        "n": 15877,
+        "accuracy": 0.9213327454808843,
+        "precision": 0.7168774051676745,
+        "recall": 0.9225327201980899,
+        "tpr": 0.9225327201980899,
+        "f1": 0.8068058778035577,
+        "fpr": 0.0789272030651341,
+        "tnr": 0.9210727969348659,
+        "fnr": 0.07746727980191015,
+        "balanced_accuracy": 0.9218027585664779,
+        "mcc": 0.7678975052702338,
+        "fpr_ci95": [
+          0.07442408241397726,
+          0.08367815777254377
+        ],
+        "tpr_ci95": [
+          0.9120946357332119,
+          0.9318240066945381
+        ]
+      }
+    },
+    "val_max_f1": {
+      "threshold": 0.910851,
+      "rule": "maximise F1 on validation",
+      "reliable": true,
+      "validation": {
+        "tp": 2401,
+        "fp": 283,
+        "tn": 12770,
+        "fn": 318,
+        "n": 15772,
+        "accuracy": 0.961894496576211,
+        "precision": 0.8945603576751118,
+        "recall": 0.8830452372195661,
+        "tpr": 0.8830452372195661,
+        "f1": 0.8887655006477883,
+        "fpr": 0.02168083965371945,
+        "tnr": 0.9783191603462805,
+        "fnr": 0.11695476278043399,
+        "balanced_accuracy": 0.9306821987829232,
+        "mcc": 0.865802411607156,
+        "fpr_ci95": [
+          0.019319478694407644,
+          0.024323663916742663
+        ],
+        "tpr_ci95": [
+          0.8704216576530914,
+          0.894587955833055
+        ]
+      },
+      "test": {
+        "tp": 2280,
+        "fp": 291,
+        "tn": 12759,
+        "fn": 547,
+        "n": 15877,
+        "accuracy": 0.9472192479687599,
+        "precision": 0.8868144690781797,
+        "recall": 0.8065086664308454,
+        "tpr": 0.8065086664308454,
+        "f1": 0.8447573175250093,
+        "fpr": 0.022298850574712644,
+        "tnr": 0.9777011494252874,
+        "fnr": 0.19349133356915457,
+        "balanced_accuracy": 0.8921049079280664,
+        "mcc": 0.8143772561237451,
+        "fpr_ci95": [
+          0.019902557737102092,
+          0.02497630765375725
+        ],
+        "tpr_ci95": [
+          0.7915344103402266,
+          0.8206510259625321
+        ]
+      }
+    },
+    "val_fpr_0.01": {
+      "threshold": 0.9740132000000001,
+      "target_fpr": 0.01,
+      "rule": "max validation TPR subject to validation FPR <= 0.01",
+      "reliable": true,
+      "validation_benign": 13053,
+      "expected_fp_at_target": 130.53,
+      "validation": {
+        "tp": 2149,
+        "fp": 130,
+        "tn": 12923,
+        "fn": 570,
+        "n": 15772,
+        "accuracy": 0.9556175500887649,
+        "precision": 0.9429574374725757,
+        "recall": 0.7903641044501655,
+        "tpr": 0.7903641044501655,
+        "f1": 0.8599439775910365,
+        "fpr": 0.009959396307362292,
+        "tnr": 0.9900406036926377,
+        "fnr": 0.2096358955498345,
+        "balanced_accuracy": 0.8902023540714016,
+        "mcc": 0.8384037860745955,
+        "fpr_ci95": [
+          0.008394228789979368,
+          0.011812924523422244
+        ],
+        "tpr_ci95": [
+          0.7746595178854334,
+          0.8052493537874541
+        ]
+      },
+      "test": {
+        "tp": 1895,
+        "fp": 100,
+        "tn": 12950,
+        "fn": 932,
+        "n": 15877,
+        "accuracy": 0.9350003149209548,
+        "precision": 0.949874686716792,
+        "recall": 0.6703218960028299,
+        "tpr": 0.6703218960028299,
+        "f1": 0.7859809207797595,
+        "fpr": 0.007662835249042145,
+        "tnr": 0.9923371647509579,
+        "fnr": 0.3296781039971701,
+        "balanced_accuracy": 0.8313295303768939,
+        "mcc": 0.7648228079151231,
+        "fpr_ci95": [
+          0.006304794276681478,
+          0.009310654895001436
+        ],
+        "tpr_ci95": [
+          0.6527717240450704,
+          0.6874097965317078
+        ]
+      }
+    },
+    "val_fpr_0.001": {
+      "threshold": 0.9987602000000001,
+      "target_fpr": 0.001,
+      "rule": "max validation TPR subject to validation FPR <= 0.001",
+      "reliable": true,
+      "validation_benign": 13053,
+      "expected_fp_at_target": 13.053,
+      "validation": {
+        "tp": 447,
+        "fp": 13,
+        "tn": 13040,
+        "fn": 2272,
+        "n": 15772,
+        "accuracy": 0.855123002789754,
+        "precision": 0.9717391304347827,
+        "recall": 0.16439867598381758,
+        "tpr": 0.16439867598381758,
+        "f1": 0.281220509594212,
+        "fpr": 0.0009959396307362292,
+        "tnr": 0.9990040603692638,
+        "fnr": 0.8356013240161824,
+        "balanced_accuracy": 0.5817013681765407,
+        "mcc": 0.36679568817138286,
+        "fpr_ci95": [
+          0.0005821413516961213,
+          0.0017033730869564852
+        ],
+        "tpr_ci95": [
+          0.15094237656201953,
+          0.17880196111814517
+        ]
+      },
+      "test": {
+        "tp": 775,
+        "fp": 18,
+        "tn": 13032,
+        "fn": 2052,
+        "n": 15877,
+        "accuracy": 0.8696227246961012,
+        "precision": 0.9773013871374527,
+        "recall": 0.2741422002122391,
+        "tpr": 0.2741422002122391,
+        "f1": 0.42817679558011046,
+        "fpr": 0.001379310344827586,
+        "tnr": 0.9986206896551724,
+        "fnr": 0.7258577997877609,
+        "balanced_accuracy": 0.6363814449337057,
+        "mcc": 0.47902545009466463,
+        "fpr_ci95": [
+          0.0008726822193797308,
+          0.0021794154864787493
+        ],
+        "tpr_ci95": [
+          0.25801302632836154,
+          0.2908843757728369
+        ]
+      },
+      "low_detection_warning": "test TPR 0.274 < 0.5: low FPR is achieved by flagging few URLs; not a useful operating point."
+    }
+  },
+  "train_info": {
+    "run_id": "urlnet_baseline__domain__seed2024",
+    "seed": 2024,
+    "best_epoch": 2,
+    "best_val_loss": 0.19414911438237886,
+    "epochs_run": 4,
+    "train_seconds": 1169.8,
+    "parameters": {
+      "total": 2754562,
+      "trainable": 2754562,
+      "embedding": 718720,
+      "non_embedding": 2035842
+    },
+    "vocab_sizes": {
+      "chars": 106,
+      "words": 22248
+    },
+    "device": "cpu",
+    "checkpoint": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\models\\checkpoints\\urlnet_baseline__domain__seed2024\\model.pt",
+    "checkpoint_mb": 10.975
+  },
+  "inference": {
+    "batch_ms_per_url": 3.180964800005313,
+    "single_url_ms": 7.775990000081947,
+    "n_urls_batch": 1000,
+    "n_urls_single": 200,
+    "device": "cpu",
+    "parameters": {
+      "total": 2754562,
+      "trainable": 2754562,
+      "embedding": 718720,
+      "non_embedding": 2035842
+    },
+    "checkpoint_mb": 10.975
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "run_id": "urlnet_pwcnn__temporal__seed13",
+  "model": "urlnet_pwcnn",
+  "split_name": "temporal",
+  "split_type": "temporal",
+  "seed": 13
+}

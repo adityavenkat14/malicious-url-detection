@@ -1,0 +1,8 @@
+split_file,train_total,train_malicious,train_benign,val_total,val_malicious,val_benign,test_total,test_malicious,test_benign,val_frac_with_url_in_train,test_frac_with_url_in_train,val_frac_with_near_dup_key_in_train,test_frac_with_near_dup_key_in_train,val_frac_with_hostname_in_train,test_frac_with_hostname_in_train,val_frac_with_registered_domain_in_train,test_frac_with_registered_domain_in_train
+random_seed13,74122,13331,60791,15882,2856,13026,15882,2856,13026,0.0,0.0,0.0,0.0,0.7063,0.7005,0.798,0.8002
+domain_seed13,74124,13375,60749,15975,2924,13051,15787,2744,13043,0.0,0.0,0.0024,0.0032,0.0,0.0,0.0,0.0
+random_seed42,74122,13331,60791,15882,2856,13026,15882,2856,13026,0.0,0.0,0.0,0.0,0.693,0.7005,0.7898,0.7995
+domain_seed42,74345,13562,60783,15749,2704,13045,15792,2777,13015,0.0,0.0,0.003,0.0037,0.0,0.0,0.0,0.0
+random_seed2024,74122,13331,60791,15882,2856,13026,15882,2856,13026,0.0,0.0,0.0,0.0,0.7017,0.7082,0.8012,0.8011
+domain_seed2024,74237,13497,60740,15772,2719,13053,15877,2827,13050,0.0,0.0,0.0036,0.0055,0.0,0.0,0.0,0.0
+temporal,74120,12722,61398,15883,3758,12125,15883,2563,13320,0.0,0.0,0.0343,0.0023,0.1764,0.0043,0.3166,0.0428

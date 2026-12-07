@@ -1,0 +1,6 @@
+# Reproducibility check: re-train with the SAME configuration, splits and seeds as experiment.yaml, but write every
+# output to smoke_outputs/reproduce_check/ so the original weights and results are never touched.
+#   python train.py --experiment configs/reproduce_check.yaml --models random_forest urlnet_baseline urlnet_pwcnn --split-types domain --seeds 42 --no-compare
+#   python scripts/verify/compare_rerun.py smoke_outputs/reproduce_check/ random_forest__domain__seed42 urlnet_baseline__domain__seed42 urlnet_pwcnn__domain__seed42
+inherits: experiment.yaml
+output_root: smoke_outputs/reproduce_check/

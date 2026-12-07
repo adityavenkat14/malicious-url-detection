@@ -1,0 +1,9 @@
+row_index,url,demo_label,label_mapped,random_forest__domain__seed42__prob_malicious,url_normalized,url_valid,invalid_reason,scheme_added,random_forest__domain__seed42__pred@val_fpr_0.01,urlnet_baseline__domain__seed42__prob_malicious,urlnet_baseline__domain__seed42__pred@val_fpr_0.01,urlnet_pwcnn__domain__seed42__prob_malicious,urlnet_pwcnn__domain__seed42__pred@val_fpr_0.01
+0,https://www.google.com,legit,0,0.900873,https://www.google.com,True,,False,malicious,0.820435,benign,0.740884,benign
+1,https://www.wikipedia.org,legit,0,0.774713,https://www.wikipedia.org,True,,False,malicious,0.147651,benign,0.068979,benign
+2,https://www.microsoft.com,legit,0,0.740916,https://www.microsoft.com,True,,False,malicious,0.717721,benign,0.266627,benign
+3,https://github.com/pytorch/pytorch/issues,legit,0,0.079652,https://github.com/pytorch/pytorch/issues,True,,False,benign,0.061588,benign,0.133827,benign
+4,http://secure-account-verification.example/login?session=12345,phish,1,0.248892,http://secure-account-verification.example/login?session=12345,True,,False,benign,0.974504,malicious,0.877677,malicious
+5,http://paypa1-login-update.example/verify/account.php?user=demo,phish,1,0.426674,http://paypa1-login-update.example/verify/account.php?user=demo,True,,False,benign,0.966219,malicious,0.038499,benign
+6,http://192.0.2.10/bank/confirm-identity.html,phish,1,0.29706,http://192.0.2.10/bank/confirm-identity.html,True,,False,benign,0.001843,benign,0.287802,benign
+7,http://bank-alert-confirm.example/signin/update?id=777,phish,1,0.333081,http://bank-alert-confirm.example/signin/update?id=777,True,,False,benign,0.778526,benign,0.836196,malicious

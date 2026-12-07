@@ -1,0 +1,40 @@
+2026-12-03 22:08:24 | INFO | train.urlnet_pwcnn__random__seed13 | run=urlnet_pwcnn__random__seed13 device=cpu threads=4 model={'emb_mode': 5, 'emb_dim': 32, 'num_filters': 256, 'filter_sizes': [3, 4, 5, 6], 'dropout': 0.5, 'branch_dim': 512, 'branch_activation': 'none', 'hidden_sizes': [512, 256, 128], 'aggregator': 'cnn', 'word_combine': 'add', 'masked_pooling': True, 'agg_cnn_filters': 64, 'agg_cnn_kernel_sizes': [2, 3, 4]}
+2026-12-03 22:08:34 | INFO | train.urlnet_pwcnn__random__seed13 | vocab: 106 chars, 23714 words (min_word_freq=1) | encoding took 10.0s
+2026-12-03 22:08:34 | INFO | train.urlnet_pwcnn__random__seed13 | parameters: {'total': 2826274, 'trainable': 2826274, 'embedding': 765632, 'non_embedding': 2060642}
+2026-12-03 22:09:19 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 1 step 100/580 loss 0.7163 acc 0.8125 (307 samples/s)
+2026-12-03 22:10:27 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 1 step 200/580 loss 0.3808 acc 0.8125 (233 samples/s)
+2026-12-03 22:11:18 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 1 step 300/580 loss 0.3700 acc 0.7188 (239 samples/s)
+2026-12-03 22:12:08 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 1 step 400/580 loss 0.2106 acc 0.8438 (243 samples/s)
+2026-12-03 22:13:05 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 1 step 500/580 loss 0.1011 acc 0.9688 (239 samples/s)
+2026-12-03 22:14:25 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 1 done in 347s | train_loss 0.4346 | val_loss 0.2748 val_acc 0.8875 | lr 1.00e-03
+2026-12-03 22:14:25 | INFO | train.urlnet_pwcnn__random__seed13 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_pwcnn__random__seed13\model.pt)
+2026-12-03 22:14:35 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 step 20/580 loss 0.2694 acc 0.9688 (253 samples/s)
+2026-12-03 22:15:49 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 step 120/580 loss 0.0919 acc 0.9375 (183 samples/s)
+2026-12-03 22:17:33 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 step 220/580 loss 0.0416 acc 0.9766 (150 samples/s)
+2026-12-03 22:18:38 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 step 320/580 loss 0.1268 acc 0.9375 (162 samples/s)
+2026-12-03 22:19:28 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 step 420/580 loss 0.0465 acc 0.9844 (177 samples/s)
+2026-12-03 22:20:45 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 step 520/580 loss 0.1553 acc 0.9688 (175 samples/s)
+2026-12-03 22:21:48 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 2 done in 443s | train_loss 0.1008 | val_loss 0.0776 val_acc 0.9707 | lr 1.00e-03
+2026-12-03 22:21:48 | INFO | train.urlnet_pwcnn__random__seed13 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_pwcnn__random__seed13\model.pt)
+2026-12-03 22:22:13 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 step 40/580 loss 0.0293 acc 1.0000 (208 samples/s)
+2026-12-03 22:24:04 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 step 140/580 loss 0.0149 acc 0.9922 (132 samples/s)
+2026-12-03 22:25:21 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 step 240/580 loss 0.2374 acc 0.9531 (144 samples/s)
+2026-12-03 22:26:20 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 step 340/580 loss 0.1832 acc 0.8672 (160 samples/s)
+2026-12-03 22:27:19 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 step 440/580 loss 0.0282 acc 0.9922 (170 samples/s)
+2026-12-03 22:28:27 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 step 540/580 loss 0.0547 acc 0.9922 (173 samples/s)
+2026-12-03 22:29:13 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 3 done in 445s | train_loss 0.0727 | val_loss 0.0967 val_acc 0.9548 | lr 1.00e-03
+2026-12-03 22:30:24 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 step 60/580 loss 0.0236 acc 0.9922 (108 samples/s)
+2026-12-03 22:31:27 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 step 160/580 loss 0.0026 acc 1.0000 (153 samples/s)
+2026-12-03 22:32:21 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 step 260/580 loss 0.1145 acc 0.8828 (177 samples/s)
+2026-12-03 22:33:05 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 step 360/580 loss 0.0072 acc 1.0000 (199 samples/s)
+2026-12-03 22:33:59 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 step 460/580 loss 0.0117 acc 0.9922 (206 samples/s)
+2026-12-03 22:34:43 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 step 560/580 loss 0.0260 acc 0.9922 (217 samples/s)
+2026-12-03 22:35:15 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 4 done in 362s | train_loss 0.0432 | val_loss 0.0552 val_acc 0.9789 | lr 5.00e-04
+2026-12-03 22:35:15 | INFO | train.urlnet_pwcnn__random__seed13 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_pwcnn__random__seed13\model.pt)
+2026-12-03 22:36:14 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 step 80/580 loss 0.0171 acc 1.0000 (173 samples/s)
+2026-12-03 22:37:28 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 step 180/580 loss 0.0037 acc 1.0000 (173 samples/s)
+2026-12-03 22:38:22 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 step 280/580 loss 0.0873 acc 0.9844 (191 samples/s)
+2026-12-03 22:39:08 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 step 380/580 loss 0.0528 acc 0.9531 (209 samples/s)
+2026-12-03 22:40:04 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 step 480/580 loss 0.0026 acc 1.0000 (213 samples/s)
+2026-12-03 22:40:51 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 step 580/580 loss 0.0119 acc 0.9922 (220 samples/s)
+2026-12-03 22:41:18 | INFO | train.urlnet_pwcnn__random__seed13 | epoch 5 done in 363s | train_loss 0.0345 | val_loss 0.0782 val_acc 0.9712 | lr 5.00e-04

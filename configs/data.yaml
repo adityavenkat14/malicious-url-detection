@@ -1,0 +1,72 @@
+# Dataset acquisition + preprocessing configuration.
+# Label convention used everywhere in this project: 1 = malicious, 0 = benign.
+seed: 42
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  dataset_file: data/processed/dataset.csv.gz
+  manifest_file: data/processed/manifest.json
+  splits_dir: data/splits
+
+sources:
+  phishtank:
+    enabled: true
+    url: http://data.phishtank.com/data/online-valid.csv.gz
+    # Optional: export PHISHTANK_APP_KEY=... if PhishTank starts requiring a key.
+    # Manual alternative: put online-valid.csv(.gz) into data/raw/phishtank/
+    file: null              # null -> newest file in data/raw/phishtank
+  commoncrawl:
+    enabled: true
+    # Crawls spread over 2023-2026 to roughly match the PhishTank submission-time distribution.
+    crawls: [CC-MAIN-2023-50, CC-MAIN-2024-22, CC-MAIN-2024-46, CC-MAIN-2025-26, CC-MAIN-2026-17, CC-MAIN-2026-47]
+    blocks_per_crawl: 285
+    max_urls_per_block: 60
+    max_urls_per_host_per_block: 10
+    sample_seed: 20261203
+    workers: 4
+    file: null              # null -> newest file in data/raw/commoncrawl
+  # Additional labelled CSVs supplied later. Labels must be mapped explicitly (never guessed).
+  custom_csv: []
+  # - name: example_dataset
+  #   path: data/raw/custom/example.csv
+  #   url_column: url
+  #   label_column: label
+  #   label_map: {malicious: 1, phishing: 1, benign: 0, legitimate: 0}
+  #   fixed_label: null
+  #   timestamp_column: null
+  #   license: "state the licence here"
+
+normalization:
+  add_missing_scheme: true     # 'example.com/x' -> 'http://example.com/x' (flagged in column scheme_added)
+  refang: true                 # hxxp://, [.] -> http://, .
+  max_url_length: 4096         # longer strings are treated as invalid records
+
+cleaning:
+  drop_label_conflicts: true            # same normalised URL with both labels -> dropped (counted)
+  # Benign candidates whose exact hostname also hosts a verified phish are likely mislabelled.
+  drop_benign_if_host_in_malicious: true
+  # Shared-hosting hostnames are exempt from the rule above when they appear this many
+  # times among benign candidates (i.e. they are clearly multi-tenant/popular hosts).
+  shared_host_min_benign_count: 1000000   # effectively disabled; set e.g. 50 to exempt popular hosts
+  # Paper (URLNet sec 4.1.1) capped any domain at <5% of the data. We cap per registered domain & label.
+  max_urls_per_domain_per_label: 300
+  # Class balance: benign rows are randomly down-sampled if benign/malicious exceeds this ratio.
+  # 5.0 keeps all collected benign URLs (observed ratio ~4.6): enough benign validation URLs to
+  # estimate FPR = 0.1% (>= 10 expected false positives). Imbalance is handled by class-weighted losses.
+  max_benign_to_malicious_ratio: 5.0
+
+splits:
+  seeds: [13, 42, 2024]
+  fractions: {train: 0.70, val: 0.15, test: 0.15}
+  random:
+    # keep near-duplicate URL clusters (see near_duplicate_key) inside one split
+    group_near_duplicates: true
+  domain:
+    group_by: registered_domain      # or: hostname
+  temporal:
+    enabled: true
+    # The split is only used if, inside every time window, each class keeps at least this share
+    # of its expected size and both classes have reliable timestamps.
+    min_class_fraction_per_window: 0.25
+    min_timestamp_coverage: 0.95

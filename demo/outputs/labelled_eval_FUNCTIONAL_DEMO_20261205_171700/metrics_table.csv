@@ -1,0 +1,4 @@
+run_id,operating_point,threshold,tp,fp,tn,fn,accuracy,precision,recall,f1,fpr,roc_auc,pr_auc
+random_forest__domain__seed42,val_fpr_0.01,0.655748336669868,0,3,1,4,0.125,0.0,0.0,,0.75,0.25,0.4303571428571429
+urlnet_baseline__domain__seed42,val_fpr_0.01,0.9587192000000001,2,0,4,2,0.75,1.0,0.5,0.6666666666666666,0.0,0.6875,0.8125
+urlnet_pwcnn__domain__seed42,val_fpr_0.01,0.8315503000000001,2,0,4,2,0.75,1.0,0.5,0.6666666666666666,0.0,0.6875,0.8125

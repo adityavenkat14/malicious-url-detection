@@ -1,0 +1,6 @@
+2026-12-03 17:36:26 | INFO | train.random_forest__random__seed42 | features: 44 (['url_length', 'hostname_length', 'registered_domain_length', 'tld_length', 'path_length']...) | extraction 0.3s
+2026-12-03 17:36:41 | INFO | train.random_forest__random__seed42 | grid {'max_features': 'sqrt', 'min_samples_leaf': 1} -> val PR-AUC 0.94905 (14.8s)
+2026-12-03 17:36:57 | INFO | train.random_forest__random__seed42 | grid {'max_features': 'sqrt', 'min_samples_leaf': 3} -> val PR-AUC 0.94138 (16.2s)
+2026-12-03 17:37:20 | INFO | train.random_forest__random__seed42 | grid {'max_features': 0.3, 'min_samples_leaf': 1} -> val PR-AUC 0.95173 (22.7s)
+2026-12-03 17:37:42 | INFO | train.random_forest__random__seed42 | grid {'max_features': 0.3, 'min_samples_leaf': 3} -> val PR-AUC 0.94702 (22.4s)
+2026-12-03 17:37:42 | INFO | train.random_forest__random__seed42 | selected (by validation PR-AUC): {'max_features': 0.3, 'min_samples_leaf': 1}

@@ -1,0 +1,11 @@
+id,url,note
+1,https://www.google.com,benign example (well-known site)
+2,https://www.wikipedia.org,benign example (well-known site)
+3,https://www.microsoft.com,benign example (well-known site)
+4,https://github.com/pytorch/pytorch/issues,benign example (page with path)
+5,http://secure-account-verification.example/login?session=12345,SYNTHETIC suspicious-looking (reserved .example domain)
+6,http://paypa1-login-update.example/verify/account.php?user=demo,SYNTHETIC suspicious-looking (reserved .example domain)
+7,http://192.0.2.10/bank/confirm-identity.html,SYNTHETIC suspicious-looking (reserved documentation IP)
+8,not a url at all,INVALID input (contains spaces)
+9,,INVALID input (empty)
+10,example.com,no scheme (http:// is prepended)

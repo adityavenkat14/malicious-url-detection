@@ -1,0 +1,1 @@
+2026-12-03 17:46:14 | INFO | eval.random_forest__temporal__seed13 | random_forest__temporal__seed13 | test ROC-AUC 0.96486 PR-AUC 0.86754 | @val-FPR1%: test TPR 0.5521 FPR 0.00781

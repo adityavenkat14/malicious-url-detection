@@ -1,0 +1,9 @@
+url,demo_label
+https://www.google.com,legit
+https://www.wikipedia.org,legit
+https://www.microsoft.com,legit
+https://github.com/pytorch/pytorch/issues,legit
+http://secure-account-verification.example/login?session=12345,phish
+http://paypa1-login-update.example/verify/account.php?user=demo,phish
+http://192.0.2.10/bank/confirm-identity.html,phish
+http://bank-alert-confirm.example/signin/update?id=777,phish

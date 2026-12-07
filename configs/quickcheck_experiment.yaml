@@ -1,0 +1,17 @@
+# Pipeline check on REAL data with truncated training (NOT results). Outputs: smoke_outputs/quickcheck/
+inherits: experiment.yaml
+output_root: smoke_outputs/quickcheck/
+split_types: [domain]
+seeds: [42]
+model_overrides:
+  urlnet_baseline:
+    train: {epochs: 1, max_steps_per_epoch: 150, log_every: 50}
+  urlnet_pwcnn:
+    train: {epochs: 1, max_steps_per_epoch: 150, log_every: 50}
+  random_forest:
+    model:
+      params: {n_estimators: 50}
+      grid: {max_features: [sqrt], min_samples_leaf: [1]}
+evaluation:
+  timing_n_urls: 500
+  bootstrap_resamples: 100

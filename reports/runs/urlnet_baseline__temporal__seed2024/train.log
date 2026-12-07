@@ -1,0 +1,40 @@
+2026-12-04 01:06:04 | INFO | train.urlnet_baseline__temporal__seed2024 | run=urlnet_baseline__temporal__seed2024 device=cpu threads=4 model={'emb_mode': 5, 'emb_dim': 32, 'num_filters': 256, 'filter_sizes': [3, 4, 5, 6], 'dropout': 0.5, 'branch_dim': 512, 'branch_activation': 'none', 'hidden_sizes': [512, 256, 128], 'aggregator': 'sum', 'word_combine': 'add', 'masked_pooling': True}
+2026-12-04 01:06:17 | INFO | train.urlnet_baseline__temporal__seed2024 | vocab: 96 chars, 22663 words (min_word_freq=1) | encoding took 12.9s
+2026-12-04 01:06:17 | INFO | train.urlnet_baseline__temporal__seed2024 | parameters: {'total': 2767202, 'trainable': 2767202, 'embedding': 731360, 'non_embedding': 2035842}
+2026-12-04 01:07:07 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 1 step 100/580 loss 0.3648 acc 0.7812 (273 samples/s)
+2026-12-04 01:07:45 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 1 step 200/580 loss 0.3702 acc 0.9453 (302 samples/s)
+2026-12-04 01:08:21 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 1 step 300/580 loss 0.2715 acc 0.8516 (316 samples/s)
+2026-12-04 01:08:57 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 1 step 400/580 loss 0.0521 acc 0.9922 (327 samples/s)
+2026-12-04 01:09:52 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 1 step 500/580 loss 0.1921 acc 0.9297 (302 samples/s)
+2026-12-04 01:10:50 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 1 done in 270s | train_loss 0.4022 | val_loss 0.2088 val_acc 0.9185 | lr 1.00e-03
+2026-12-04 01:10:51 | INFO | train.urlnet_baseline__temporal__seed2024 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__temporal__seed2024\model.pt)
+2026-12-04 01:11:01 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 step 20/580 loss 0.0725 acc 0.9609 (258 samples/s)
+2026-12-04 01:11:55 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 step 120/580 loss 0.0905 acc 0.9766 (240 samples/s)
+2026-12-04 01:12:55 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 step 220/580 loss 0.1310 acc 0.9844 (227 samples/s)
+2026-12-04 01:13:52 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 step 320/580 loss 0.1649 acc 0.8125 (226 samples/s)
+2026-12-04 01:14:29 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 step 420/580 loss 0.1901 acc 0.9766 (246 samples/s)
+2026-12-04 01:15:08 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 step 520/580 loss 0.2867 acc 0.9766 (258 samples/s)
+2026-12-04 01:15:45 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 2 done in 294s | train_loss 0.1234 | val_loss 0.2767 val_acc 0.8817 | lr 1.00e-03
+2026-12-04 01:16:06 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 step 40/580 loss 0.0949 acc 0.9141 (239 samples/s)
+2026-12-04 01:16:43 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 step 140/580 loss 0.0840 acc 0.9688 (308 samples/s)
+2026-12-04 01:17:17 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 step 240/580 loss 0.0528 acc 0.9766 (331 samples/s)
+2026-12-04 01:18:08 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 step 340/580 loss 0.0379 acc 0.9766 (304 samples/s)
+2026-12-04 01:19:01 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 step 440/580 loss 0.0079 acc 1.0000 (286 samples/s)
+2026-12-04 01:19:46 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 step 540/580 loss 0.0076 acc 1.0000 (286 samples/s)
+2026-12-04 01:20:19 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 3 done in 275s | train_loss 0.0785 | val_loss 0.1671 val_acc 0.9382 | lr 5.00e-04
+2026-12-04 01:20:20 | INFO | train.urlnet_baseline__temporal__seed2024 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__temporal__seed2024\model.pt)
+2026-12-04 01:20:43 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 step 60/580 loss 0.1232 acc 0.8594 (326 samples/s)
+2026-12-04 01:21:24 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 step 160/580 loss 0.0899 acc 0.8516 (317 samples/s)
+2026-12-04 01:22:04 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 step 260/580 loss 0.0647 acc 0.9609 (319 samples/s)
+2026-12-04 01:22:37 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 step 360/580 loss 0.1080 acc 0.9453 (335 samples/s)
+2026-12-04 01:23:10 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 step 460/580 loss 0.0961 acc 0.9922 (346 samples/s)
+2026-12-04 01:24:04 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 step 560/580 loss 0.0186 acc 1.0000 (320 samples/s)
+2026-12-04 01:24:37 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 4 done in 257s | train_loss 0.0631 | val_loss 0.1742 val_acc 0.9302 | lr 5.00e-04
+2026-12-04 01:25:17 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 step 80/580 loss 0.0447 acc 0.9844 (254 samples/s)
+2026-12-04 01:26:09 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 step 180/580 loss 0.0704 acc 0.9453 (249 samples/s)
+2026-12-04 01:26:50 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 step 280/580 loss 0.0014 acc 1.0000 (269 samples/s)
+2026-12-04 01:27:30 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 step 380/580 loss 0.0229 acc 0.9922 (280 samples/s)
+2026-12-04 01:28:15 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 step 480/580 loss 0.1210 acc 0.8281 (282 samples/s)
+2026-12-04 01:28:52 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 step 580/580 loss 0.0137 acc 0.9922 (290 samples/s)
+2026-12-04 01:29:10 | INFO | train.urlnet_baseline__temporal__seed2024 | epoch 5 done in 274s | train_loss 0.0473 | val_loss 0.1777 val_acc 0.9331 | lr 2.50e-04
+2026-12-04 01:29:10 | INFO | train.urlnet_baseline__temporal__seed2024 | early stopping at epoch 5 (best epoch 3)

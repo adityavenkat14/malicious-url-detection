@@ -1,0 +1,41 @@
+2026-12-03 20:44:28 | INFO | train.urlnet_baseline__random__seed42 | run=urlnet_baseline__random__seed42 device=cpu threads=4 model={'emb_mode': 5, 'emb_dim': 32, 'num_filters': 256, 'filter_sizes': [3, 4, 5, 6], 'dropout': 0.5, 'branch_dim': 512, 'branch_activation': 'none', 'hidden_sizes': [512, 256, 128], 'aggregator': 'sum', 'word_combine': 'add', 'masked_pooling': True}
+2026-12-03 20:44:40 | INFO | train.urlnet_baseline__random__seed42 | vocab: 107 chars, 23648 words (min_word_freq=1) | encoding took 11.6s
+2026-12-03 20:44:40 | INFO | train.urlnet_baseline__random__seed42 | parameters: {'total': 2799426, 'trainable': 2799426, 'embedding': 763584, 'non_embedding': 2035842}
+2026-12-03 20:45:39 | INFO | train.urlnet_baseline__random__seed42 | epoch 1 step 100/580 loss 0.3438 acc 0.9141 (235 samples/s)
+2026-12-03 20:46:48 | INFO | train.urlnet_baseline__random__seed42 | epoch 1 step 200/580 loss 0.2123 acc 0.9531 (207 samples/s)
+2026-12-03 20:47:41 | INFO | train.urlnet_baseline__random__seed42 | epoch 1 step 300/580 loss 0.1260 acc 0.9609 (217 samples/s)
+2026-12-03 20:48:58 | INFO | train.urlnet_baseline__random__seed42 | epoch 1 step 400/580 loss 0.2263 acc 0.9297 (202 samples/s)
+2026-12-03 20:49:47 | INFO | train.urlnet_baseline__random__seed42 | epoch 1 step 500/580 loss 0.2962 acc 0.8359 (211 samples/s)
+2026-12-03 20:50:47 | INFO | train.urlnet_baseline__random__seed42 | epoch 1 done in 363s | train_loss 0.4739 | val_loss 0.1876 val_acc 0.9272 | lr 1.00e-03
+2026-12-03 20:50:47 | INFO | train.urlnet_baseline__random__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__random__seed42\model.pt)
+2026-12-03 20:51:01 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 step 20/580 loss 0.0649 acc 0.9688 (185 samples/s)
+2026-12-03 20:51:42 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 step 120/580 loss 0.1664 acc 0.8750 (280 samples/s)
+2026-12-03 20:52:44 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 step 220/580 loss 0.4353 acc 0.9000 (241 samples/s)
+2026-12-03 20:53:33 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 step 320/580 loss 0.0878 acc 0.9844 (247 samples/s)
+2026-12-03 20:54:16 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 step 420/580 loss 0.1539 acc 0.9062 (257 samples/s)
+2026-12-03 20:54:56 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 step 520/580 loss 0.0627 acc 0.9844 (268 samples/s)
+2026-12-03 20:55:31 | INFO | train.urlnet_baseline__random__seed42 | epoch 2 done in 284s | train_loss 0.1439 | val_loss 0.1342 val_acc 0.9447 | lr 1.00e-03
+2026-12-03 20:55:31 | INFO | train.urlnet_baseline__random__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__random__seed42\model.pt)
+2026-12-03 20:55:45 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 step 40/580 loss 0.0354 acc 0.9922 (363 samples/s)
+2026-12-03 20:56:26 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 step 140/580 loss 0.0623 acc 0.9844 (325 samples/s)
+2026-12-03 20:57:09 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 step 240/580 loss 0.0645 acc 0.9922 (315 samples/s)
+2026-12-03 20:57:41 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 step 340/580 loss 0.0075 acc 1.0000 (334 samples/s)
+2026-12-03 20:58:31 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 step 440/580 loss 0.0738 acc 0.9609 (313 samples/s)
+2026-12-03 20:59:18 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 step 540/580 loss 0.0281 acc 0.9922 (304 samples/s)
+2026-12-03 20:59:56 | INFO | train.urlnet_baseline__random__seed42 | epoch 3 done in 265s | train_loss 0.0962 | val_loss 0.0829 val_acc 0.9658 | lr 1.00e-03
+2026-12-03 20:59:56 | INFO | train.urlnet_baseline__random__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__random__seed42\model.pt)
+2026-12-03 21:00:20 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 step 60/580 loss 0.0925 acc 0.9531 (323 samples/s)
+2026-12-03 21:00:55 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 step 160/580 loss 0.0336 acc 0.9922 (351 samples/s)
+2026-12-03 21:01:33 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 step 260/580 loss 0.0134 acc 0.9922 (345 samples/s)
+2026-12-03 21:02:12 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 step 360/580 loss 0.0416 acc 0.9688 (339 samples/s)
+2026-12-03 21:02:48 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 step 460/580 loss 0.0293 acc 0.9922 (342 samples/s)
+2026-12-03 21:03:28 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 step 560/580 loss 0.0019 acc 1.0000 (338 samples/s)
+2026-12-03 21:03:57 | INFO | train.urlnet_baseline__random__seed42 | epoch 4 done in 241s | train_loss 0.0760 | val_loss 0.1342 val_acc 0.9505 | lr 1.00e-03
+2026-12-03 21:04:34 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 step 80/580 loss 0.1282 acc 0.8516 (280 samples/s)
+2026-12-03 21:05:14 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 step 180/580 loss 0.0274 acc 0.9922 (299 samples/s)
+2026-12-03 21:05:56 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 step 280/580 loss 0.0118 acc 0.9922 (302 samples/s)
+2026-12-03 21:06:29 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 step 380/580 loss 0.0649 acc 0.9453 (320 samples/s)
+2026-12-03 21:07:20 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 step 480/580 loss 0.0204 acc 1.0000 (303 samples/s)
+2026-12-03 21:07:57 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 step 580/580 loss 0.0494 acc 0.9844 (309 samples/s)
+2026-12-03 21:08:12 | INFO | train.urlnet_baseline__random__seed42 | epoch 5 done in 255s | train_loss 0.0525 | val_loss 0.0972 val_acc 0.9639 | lr 5.00e-04
+2026-12-03 21:08:12 | INFO | train.urlnet_baseline__random__seed42 | early stopping at epoch 5 (best epoch 3)

@@ -1,0 +1,7 @@
+{
+  "run_id": "random_forest__random__seed2024",
+  "model": "random_forest",
+  "split_name": "random_seed2024",
+  "split_type": "random",
+  "seed": 2024
+}

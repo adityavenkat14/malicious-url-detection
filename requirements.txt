@@ -1,0 +1,15 @@
+# Tested with Python 3.12.1 on Windows 11 (CPU only). Pinned to the versions used for the reported runs.
+# For a CUDA build of PyTorch follow https://pytorch.org/get-started/locally/ and keep the other pins.
+torch==2.13.0
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+matplotlib==3.11.2
+pyyaml==6.0.3
+requests==2.34.2
+tldextract==5.4.0
+joblib==1.5.3
+tqdm==4.70.0
+streamlit==1.68.0
+pytest==8.3.5

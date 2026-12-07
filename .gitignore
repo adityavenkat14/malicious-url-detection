@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+tests/.tmp/
+
+# Data (large / third-party licensed). Re-create with: python prepare_data.py all
+data/raw/**
+!data/raw/**/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/splits/**
+!data/splits/.gitkeep
+data/external_test/**
+!data/external_test/.gitkeep
+data/samples/processed/
+data/samples/splits_smoke/
+
+# Model artefacts
+models/checkpoints/**
+!models/checkpoints/.gitkeep
+
+# Run outputs that are large; tables/figures/summary reports are kept
+reports/runs/**/predictions_*.csv.gz
+reports/runs/**/threshold_sweep_*.csv
+reports/external/**/uploaded_input.csv
+reports/logs/
+reports/cc_download.log
+smoke_outputs/
+
+# Secrets / local tool settings
+.env
+.env.*
+.claude/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

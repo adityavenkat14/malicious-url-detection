@@ -1,0 +1,21 @@
+{
+  "run_id": "random_forest__temporal__seed2024",
+  "seed": 2024,
+  "selected_params": {
+    "n_estimators": 300,
+    "criterion": "gini",
+    "max_depth": null,
+    "class_weight": "balanced_subsample",
+    "n_jobs": -1,
+    "bootstrap": true,
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+  },
+  "train_seconds": 103.9,
+  "parameters": {
+    "total": 1120532,
+    "note": "total number of tree nodes (RF has no weights)"
+  },
+  "checkpoint": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\models\\checkpoints\\random_forest__temporal__seed2024\\model.joblib",
+  "checkpoint_mb": 25.731
+}

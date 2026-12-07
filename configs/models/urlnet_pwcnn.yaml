@@ -1,0 +1,14 @@
+# Model B - PROPOSED variant to be validated: URLNet with a per-word character CNN.
+# Everything is inherited from Model A; only the character-level word embedding changes:
+#   A: e_cw(word) = SUM_c Emb(c)                         (order-free bag of characters)
+#   B: e_cw(word) = W * maxpool_t ReLU(Conv_k(Emb(<word>)))  for k in {2,3,4}
+# so local character order inside each word (n-grams such as "pay", "-log", "0gin") is preserved.
+inherits: urlnet_baseline.yaml
+name: urlnet_pwcnn
+description: "URLNet + per-word character CNN for the character-level word embedding (proposed, under evaluation)."
+
+model:
+  aggregator: cnn               # sum | mean | max | cnn | sum_cnn | bigru  (ablations)
+  agg_cnn_filters: 64
+  agg_cnn_kernel_sizes: [2, 3, 4]
+  word_combine: add             # add | concat | gate

@@ -1,0 +1,42 @@
+# Model A - original URLNet (embedding mode 5: char CNN + char-level word CNN), re-implemented in PyTorch.
+# Values marked (orig) are the defaults of the official repo / paper. Deviations are marked (dev).
+name: urlnet_baseline
+type: urlnet
+description: "Original URLNet architecture (Le et al., 2018), mode 5, PyTorch re-implementation."
+
+tokenizer:
+  max_len_chars: 200        # (orig) L1
+  max_len_words: 200        # (orig) L2
+  max_len_subwords: 20      # (orig) L3
+  min_word_freq: 1          # (orig) words seen <= 1 time in TRAIN -> <UNKNOWN>
+  delimit_mode: 1           # (orig) special characters are words
+
+model:
+  emb_mode: 5               # (orig) 1 char | 2 word | 3 char+word | 4 char-level word | 5 char + char-level word
+  emb_dim: 32               # (orig)
+  num_filters: 256          # (orig)
+  filter_sizes: [3, 4, 5, 6]  # (orig)
+  dropout: 0.5              # (orig) keep_prob 0.5 on pooled features
+  branch_dim: 512           # (orig) per-branch FC 1024 -> 512
+  branch_activation: none   # (orig code) linear projection; the paper figure shows ReLU -> set 'relu' to follow the figure
+  hidden_sizes: [512, 256, 128]  # (orig)
+  aggregator: sum           # (orig) character embeddings of a word are SUMMED (order-free)
+  word_combine: add         # (orig) URL_w + URL_cw
+  masked_pooling: true      # (dev) ignore padding windows -> allows dynamic padding on CPU; false = fixed 200/200/20 padding
+
+train:
+  epochs: 5                 # (orig) nb_epochs
+  batch_size: 128           # (orig)
+  eval_batch_size: 512
+  lr: 0.001                 # (orig) Adam
+  weight_decay: 0.0         # (orig) l2_reg_lambda = 0
+  class_weight: balanced    # (dev) inverse-frequency CE weights (same for A and B)
+  lr_scheduler: {type: plateau, factor: 0.5, patience: 0}   # (dev) ReduceLROnPlateau on val loss
+  early_stopping_patience: 2  # (dev) epochs without val-loss improvement
+  early_stopping_min_delta: 0.0
+  max_grad_norm: null
+  length_bucketing: true    # (dev) seeded "sortish" batches of similar URL length (CPU speed; needs masked_pooling)
+  max_steps_per_epoch: null # set an int for quick smoke runs
+  log_every: 100
+  device: auto              # cuda if available, else cpu
+  num_threads: 4            # torch CPU threads (4 was fastest on the 4-core development laptop)

@@ -1,0 +1,57 @@
+name: urlnet_pwcnn
+type: urlnet
+description: URLNet + per-word character CNN for the character-level word embedding
+  (proposed, under evaluation).
+tokenizer:
+  max_len_chars: 200
+  max_len_words: 200
+  max_len_subwords: 20
+  min_word_freq: 1
+  delimit_mode: 1
+model:
+  emb_mode: 5
+  emb_dim: 32
+  num_filters: 256
+  filter_sizes:
+  - 3
+  - 4
+  - 5
+  - 6
+  dropout: 0.5
+  branch_dim: 512
+  branch_activation: none
+  hidden_sizes:
+  - 512
+  - 256
+  - 128
+  aggregator: cnn
+  word_combine: add
+  masked_pooling: true
+  agg_cnn_filters: 64
+  agg_cnn_kernel_sizes:
+  - 2
+  - 3
+  - 4
+train:
+  epochs: 5
+  batch_size: 128
+  eval_batch_size: 512
+  lr: 0.001
+  weight_decay: 0.0
+  class_weight: balanced
+  lr_scheduler:
+    type: plateau
+    factor: 0.5
+    patience: 0
+  early_stopping_patience: 2
+  early_stopping_min_delta: 0.0
+  max_grad_norm: null
+  length_bucketing: true
+  max_steps_per_epoch: null
+  log_every: 100
+  device: auto
+  num_threads: 4
+run:
+  run_id: urlnet_pwcnn__random__seed42
+  split: random_seed42
+  seed: 42

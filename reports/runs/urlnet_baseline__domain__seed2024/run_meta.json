@@ -1,0 +1,7 @@
+{
+  "run_id": "urlnet_baseline__domain__seed2024",
+  "model": "urlnet_baseline",
+  "split_name": "domain_seed2024",
+  "split_type": "domain",
+  "seed": 2024
+}

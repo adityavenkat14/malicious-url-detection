@@ -1,0 +1,7 @@
+{
+  "run_id": "urlnet_pwcnn__random__seed2024",
+  "model": "urlnet_pwcnn",
+  "split_name": "random_seed2024",
+  "split_type": "random",
+  "seed": 2024
+}

@@ -1,0 +1,7 @@
+{
+  "run_id": "urlnet_baseline__temporal__seed13",
+  "model": "urlnet_baseline",
+  "split_name": "temporal",
+  "split_type": "temporal",
+  "seed": 13
+}

@@ -1,0 +1,41 @@
+2026-12-03 17:56:50 | INFO | train.urlnet_baseline__domain__seed42 | run=urlnet_baseline__domain__seed42 device=cpu threads=4 model={'emb_mode': 5, 'emb_dim': 32, 'num_filters': 256, 'filter_sizes': [3, 4, 5, 6], 'dropout': 0.5, 'branch_dim': 512, 'branch_activation': 'none', 'hidden_sizes': [512, 256, 128], 'aggregator': 'sum', 'word_combine': 'add', 'masked_pooling': True}
+2026-12-03 17:57:00 | INFO | train.urlnet_baseline__domain__seed42 | vocab: 105 chars, 22128 words (min_word_freq=1) | encoding took 9.9s
+2026-12-03 17:57:00 | INFO | train.urlnet_baseline__domain__seed42 | parameters: {'total': 2750658, 'trainable': 2750658, 'embedding': 714816, 'non_embedding': 2035842}
+2026-12-03 17:57:45 | INFO | train.urlnet_baseline__domain__seed42 | epoch 1 step 100/581 loss 0.4882 acc 0.5078 (317 samples/s)
+2026-12-03 17:58:35 | INFO | train.urlnet_baseline__domain__seed42 | epoch 1 step 200/581 loss 0.2998 acc 0.9375 (281 samples/s)
+2026-12-03 17:59:51 | INFO | train.urlnet_baseline__domain__seed42 | epoch 1 step 300/581 loss 0.1950 acc 0.8672 (230 samples/s)
+2026-12-03 18:00:44 | INFO | train.urlnet_baseline__domain__seed42 | epoch 1 step 400/581 loss 0.1347 acc 0.9609 (232 samples/s)
+2026-12-03 18:01:23 | INFO | train.urlnet_baseline__domain__seed42 | epoch 1 step 500/581 loss 0.2020 acc 0.8125 (247 samples/s)
+2026-12-03 18:02:23 | INFO | train.urlnet_baseline__domain__seed42 | epoch 1 done in 319s | train_loss 0.4058 | val_loss 0.2107 val_acc 0.9199 | lr 1.00e-03
+2026-12-03 18:02:23 | INFO | train.urlnet_baseline__domain__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__domain__seed42\model.pt)
+2026-12-03 18:02:32 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 step 19/581 loss 0.1355 acc 0.9688 (270 samples/s)
+2026-12-03 18:03:11 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 step 119/581 loss 0.0946 acc 0.9609 (320 samples/s)
+2026-12-03 18:03:47 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 step 219/581 loss 0.1233 acc 0.9375 (332 samples/s)
+2026-12-03 18:04:30 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 step 319/581 loss 0.2923 acc 0.8516 (323 samples/s)
+2026-12-03 18:05:17 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 step 419/581 loss 0.1077 acc 0.9766 (308 samples/s)
+2026-12-03 18:06:07 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 step 519/581 loss 0.1074 acc 0.9766 (297 samples/s)
+2026-12-03 18:06:53 | INFO | train.urlnet_baseline__domain__seed42 | epoch 2 done in 270s | train_loss 0.1281 | val_loss 0.2024 val_acc 0.9262 | lr 1.00e-03
+2026-12-03 18:06:53 | INFO | train.urlnet_baseline__domain__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__domain__seed42\model.pt)
+2026-12-03 18:07:07 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 step 38/581 loss 0.0560 acc 0.9922 (359 samples/s)
+2026-12-03 18:07:46 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 step 138/581 loss 0.0746 acc 0.9766 (336 samples/s)
+2026-12-03 18:08:26 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 step 238/581 loss 0.0198 acc 1.0000 (330 samples/s)
+2026-12-03 18:09:03 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 step 338/581 loss 0.0748 acc 0.9609 (334 samples/s)
+2026-12-03 18:09:47 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 step 438/581 loss 0.1138 acc 0.9453 (323 samples/s)
+2026-12-03 18:10:38 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 step 538/581 loss 0.0890 acc 0.9922 (307 samples/s)
+2026-12-03 18:11:19 | INFO | train.urlnet_baseline__domain__seed42 | epoch 3 done in 266s | train_loss 0.0851 | val_loss 0.1841 val_acc 0.9230 | lr 1.00e-03
+2026-12-03 18:11:20 | INFO | train.urlnet_baseline__domain__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__domain__seed42\model.pt)
+2026-12-03 18:11:50 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 step 57/581 loss 0.0329 acc 0.9922 (238 samples/s)
+2026-12-03 18:12:37 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 step 157/581 loss 0.0488 acc 0.9688 (260 samples/s)
+2026-12-03 18:13:15 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 step 257/581 loss 0.0037 acc 1.0000 (285 samples/s)
+2026-12-03 18:13:58 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 step 357/581 loss 0.1644 acc 0.9922 (288 samples/s)
+2026-12-03 18:14:39 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 step 457/581 loss 0.1223 acc 0.9531 (294 samples/s)
+2026-12-03 18:15:24 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 step 557/581 loss 0.1155 acc 0.9688 (292 samples/s)
+2026-12-03 18:15:49 | INFO | train.urlnet_baseline__domain__seed42 | epoch 4 done in 269s | train_loss 0.0692 | val_loss 0.2772 val_acc 0.9018 | lr 1.00e-03
+2026-12-03 18:16:27 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 step 76/581 loss 0.0131 acc 0.9922 (255 samples/s)
+2026-12-03 18:17:24 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 step 176/581 loss 0.0622 acc 0.9688 (238 samples/s)
+2026-12-03 18:18:20 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 step 276/581 loss 0.0154 acc 1.0000 (234 samples/s)
+2026-12-03 18:19:00 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 step 376/581 loss 0.0114 acc 0.9922 (252 samples/s)
+2026-12-03 18:19:45 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 step 476/581 loss 0.0057 acc 1.0000 (258 samples/s)
+2026-12-03 18:20:27 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 step 576/581 loss 0.0273 acc 0.9922 (265 samples/s)
+2026-12-03 18:20:53 | INFO | train.urlnet_baseline__domain__seed42 | epoch 5 done in 304s | train_loss 0.0447 | val_loss 0.1356 val_acc 0.9498 | lr 5.00e-04
+2026-12-03 18:20:53 | INFO | train.urlnet_baseline__domain__seed42 |   new best val_loss -> checkpoint saved (C:\Users\DELL\OneDrive\Documents\ChatGPT\malicious-url-detection\models\checkpoints\urlnet_baseline__domain__seed42\model.pt)

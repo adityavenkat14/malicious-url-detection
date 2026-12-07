@@ -1,0 +1,1 @@
+2026-12-03 17:42:59 | INFO | eval.random_forest__domain__seed42 | random_forest__domain__seed42 | test ROC-AUC 0.98019 PR-AUC 0.93643 | @val-FPR1%: test TPR 0.7598 FPR 0.01260

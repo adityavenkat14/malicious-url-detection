@@ -1,0 +1,51 @@
+name: urlnet_baseline
+type: urlnet
+description: Original URLNet architecture (Le et al., 2018), mode 5, PyTorch re-implementation.
+tokenizer:
+  max_len_chars: 200
+  max_len_words: 200
+  max_len_subwords: 20
+  min_word_freq: 1
+  delimit_mode: 1
+model:
+  emb_mode: 5
+  emb_dim: 32
+  num_filters: 256
+  filter_sizes:
+  - 3
+  - 4
+  - 5
+  - 6
+  dropout: 0.5
+  branch_dim: 512
+  branch_activation: none
+  hidden_sizes:
+  - 512
+  - 256
+  - 128
+  aggregator: sum
+  word_combine: add
+  masked_pooling: true
+train:
+  epochs: 5
+  batch_size: 128
+  eval_batch_size: 512
+  lr: 0.001
+  weight_decay: 0.0
+  class_weight: balanced
+  lr_scheduler:
+    type: plateau
+    factor: 0.5
+    patience: 0
+  early_stopping_patience: 2
+  early_stopping_min_delta: 0.0
+  max_grad_norm: null
+  length_bucketing: true
+  max_steps_per_epoch: null
+  log_every: 100
+  device: auto
+  num_threads: 4
+run:
+  run_id: urlnet_baseline__temporal__seed2024
+  split: temporal
+  seed: 2024

@@ -1,0 +1,21 @@
+# SMOKE TEST ONLY: synthetic data, tiny models, 2 epochs. Outputs go to smoke_outputs/ (git-ignored).
+inherits: experiment.yaml
+data_config: configs/smoke_data.yaml
+output_root: smoke_outputs/
+models: [random_forest, urlnet_baseline, urlnet_pwcnn]
+split_types: [random, domain, temporal]
+seeds: [1]
+model_overrides:
+  urlnet_baseline:
+    model: {num_filters: 16}
+    train: {epochs: 2, batch_size: 64, log_every: 5}
+  urlnet_pwcnn:
+    model: {num_filters: 16, agg_cnn_filters: 8}
+    train: {epochs: 2, batch_size: 64, log_every: 5}
+  random_forest:
+    model:
+      params: {n_estimators: 30}
+      grid: {max_features: [sqrt], min_samples_leaf: [1]}
+evaluation:
+  timing_n_urls: 100
+  bootstrap_resamples: 50

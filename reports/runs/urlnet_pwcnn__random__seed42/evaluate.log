@@ -1,0 +1,1 @@
+2026-12-03 21:43:54 | INFO | eval.urlnet_pwcnn__random__seed42 | urlnet_pwcnn__random__seed42 | test ROC-AUC 0.99610 PR-AUC 0.98581 | @val-FPR1%: test TPR 0.9202 FPR 0.00975

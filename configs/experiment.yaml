@@ -1,0 +1,27 @@
+# Full experiment: every model x split type x seed.
+data_config: configs/data.yaml
+model_configs:
+  urlnet_baseline: configs/models/urlnet_baseline.yaml
+  urlnet_pwcnn: configs/models/urlnet_pwcnn.yaml
+  random_forest: configs/models/random_forest.yaml
+models: [random_forest, urlnet_baseline, urlnet_pwcnn]
+split_types: [random, domain, temporal]     # temporal is skipped automatically if data/splits/temporal.csv is absent
+seeds: [13, 42, 2024]                       # temporal split is fixed; seeds then only change model initialisation
+
+evaluation:
+  target_fprs: [0.01, 0.001]
+  # an FPR target is only reported as reliable if (#benign validation URLs x target) >= this
+  min_expected_false_positives: 10
+  roc_fpr_levels: [0.0001, 0.001, 0.01, 0.1]
+  low_detection_warning_tpr: 0.5
+  timing_n_urls: 1000
+  bootstrap_resamples: 1000
+
+# Models used by default for the external (professor) test set and the Streamlit app.
+deployment:
+  split_type: domain        # most conservative generalisation setting
+  # Model whose verdict the app shows as the FINAL answer (the others are shown for comparison).
+  # Decided on 2026-12-05, BEFORE the external dataset was seen. B is the proposed model; its advantage over A is
+  # NOT statistically established, so external evaluations still report all three models.
+  main_model: urlnet_pwcnn
+  main_seed: 42

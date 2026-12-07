@@ -1,0 +1,1 @@
+2026-12-03 20:08:10 | INFO | eval.urlnet_baseline__domain__seed2024 | urlnet_baseline__domain__seed2024 | test ROC-AUC 0.97873 PR-AUC 0.91638 | @val-FPR1%: test TPR 0.6703 FPR 0.00766

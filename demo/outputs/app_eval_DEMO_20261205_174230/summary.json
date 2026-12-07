@@ -1,0 +1,132 @@
+{
+  "input_file": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\demo\\outputs\\app_eval_DEMO_20261205_174230\\uploaded_input.csv",
+  "rows": 8,
+  "url_column": "url",
+  "label_column": "demo_label",
+  "generated_at_utc": "2026-12-05T13:42:30+00:00",
+  "threshold_policy": "thresholds read from each checkpoint's thresholds.json (chosen on our validation split); this file was NOT used to choose or adjust anything",
+  "models": {
+    "urlnet_pwcnn__domain__seed42": {
+      "checkpoint": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\models\\checkpoints\\urlnet_pwcnn__domain__seed42",
+      "model_type": "urlnet",
+      "operating_points": {
+        "val_fpr_0.01": {
+          "threshold": 0.8315503000000001,
+          "predicted_malicious": 2,
+          "metrics": {
+            "tp": 2,
+            "fp": 0,
+            "tn": 4,
+            "fn": 2,
+            "n": 8,
+            "accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.5,
+            "tpr": 0.5,
+            "f1": 0.6666666666666666,
+            "fpr": 0.0,
+            "tnr": 1.0,
+            "fnr": 0.5,
+            "balanced_accuracy": 0.75,
+            "mcc": 0.5773502691896258,
+            "fpr_ci95": [
+              0.0,
+              0.48990002040399916
+            ],
+            "tpr_ci95": [
+              0.15003570882017148,
+              0.8499642911798285
+            ]
+          }
+        }
+      },
+      "threshold_free": {
+        "roc_auc": 0.6875,
+        "pr_auc": 0.8125
+      }
+    },
+    "urlnet_baseline__domain__seed42": {
+      "checkpoint": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\models\\checkpoints\\urlnet_baseline__domain__seed42",
+      "model_type": "urlnet",
+      "operating_points": {
+        "val_fpr_0.01": {
+          "threshold": 0.9587192000000001,
+          "predicted_malicious": 2,
+          "metrics": {
+            "tp": 2,
+            "fp": 0,
+            "tn": 4,
+            "fn": 2,
+            "n": 8,
+            "accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.5,
+            "tpr": 0.5,
+            "f1": 0.6666666666666666,
+            "fpr": 0.0,
+            "tnr": 1.0,
+            "fnr": 0.5,
+            "balanced_accuracy": 0.75,
+            "mcc": 0.5773502691896258,
+            "fpr_ci95": [
+              0.0,
+              0.48990002040399916
+            ],
+            "tpr_ci95": [
+              0.15003570882017148,
+              0.8499642911798285
+            ]
+          }
+        }
+      },
+      "threshold_free": {
+        "roc_auc": 0.6875,
+        "pr_auc": 0.8125
+      }
+    },
+    "random_forest__domain__seed42": {
+      "checkpoint": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\models\\checkpoints\\random_forest__domain__seed42",
+      "model_type": "random_forest",
+      "operating_points": {
+        "val_fpr_0.01": {
+          "threshold": 0.655748336669868,
+          "predicted_malicious": 3,
+          "metrics": {
+            "tp": 0,
+            "fp": 3,
+            "tn": 1,
+            "fn": 4,
+            "n": 8,
+            "accuracy": 0.125,
+            "precision": 0.0,
+            "recall": 0.0,
+            "tpr": 0.0,
+            "f1": NaN,
+            "fpr": 0.75,
+            "tnr": 0.25,
+            "fnr": 1.0,
+            "balanced_accuracy": 0.125,
+            "mcc": -0.7745966692414834,
+            "fpr_ci95": [
+              0.3006360524426366,
+              0.9544139373553637
+            ],
+            "tpr_ci95": [
+              0.0,
+              0.48990002040399916
+            ]
+          }
+        }
+      },
+      "threshold_free": {
+        "roc_auc": 0.25,
+        "pr_auc": 0.4303571428571429
+      }
+    }
+  },
+  "label_map": {
+    "legit": 0,
+    "phish": 1
+  },
+  "rows_with_unmapped_or_missing_label": 0
+}

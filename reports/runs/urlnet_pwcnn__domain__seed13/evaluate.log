@@ -1,0 +1,1 @@
+2026-12-03 19:47:16 | INFO | eval.urlnet_pwcnn__domain__seed13 | urlnet_pwcnn__domain__seed13 | test ROC-AUC 0.98162 PR-AUC 0.92946 | @val-FPR1%: test TPR 0.6578 FPR 0.00859

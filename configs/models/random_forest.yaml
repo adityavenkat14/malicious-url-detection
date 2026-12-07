@@ -1,0 +1,17 @@
+# Model C - Random Forest on lexical URL features (src/features/lexical.py).
+name: random_forest
+type: random_forest
+description: "Random Forest on 44 hand-crafted lexical URL features."
+
+model:
+  params:
+    n_estimators: 300
+    criterion: gini
+    max_depth: null
+    class_weight: balanced_subsample   # class-imbalance handling
+    n_jobs: -1
+    bootstrap: true
+  # small grid; the configuration with the best VALIDATION PR-AUC is kept
+  grid:
+    max_features: [sqrt, 0.3]
+    min_samples_leaf: [1, 3]

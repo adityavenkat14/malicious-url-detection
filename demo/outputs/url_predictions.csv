@@ -1,0 +1,11 @@
+id,url,note,url_valid,invalid_reason,random_forest__domain__seed42__prob_malicious,random_forest__domain__seed42__prediction,urlnet_baseline__domain__seed42__prob_malicious,urlnet_baseline__domain__seed42__prediction,urlnet_pwcnn__domain__seed42__prob_malicious,urlnet_pwcnn__domain__seed42__prediction
+1,https://www.google.com,benign example (well-known site),True,,0.900873,malicious,0.820435,benign,0.740884,benign
+2,https://www.wikipedia.org,benign example (well-known site),True,,0.774713,malicious,0.147651,benign,0.068979,benign
+3,https://www.microsoft.com,benign example (well-known site),True,,0.740916,malicious,0.717721,benign,0.266627,benign
+4,https://github.com/pytorch/pytorch/issues,benign example (page with path),True,,0.079652,benign,0.061588,benign,0.133827,benign
+5,http://secure-account-verification.example/login?session=12345,SYNTHETIC suspicious-looking (reserved .example domain),True,,0.248892,benign,0.974504,malicious,0.877677,malicious
+6,http://paypa1-login-update.example/verify/account.php?user=demo,SYNTHETIC suspicious-looking (reserved .example domain),True,,0.426674,benign,0.966219,malicious,0.038499,benign
+7,http://192.0.2.10/bank/confirm-identity.html,SYNTHETIC suspicious-looking (reserved documentation IP),True,,0.29706,benign,0.001843,benign,0.287802,benign
+8,not a url at all,INVALID input (contains spaces),False,contains_whitespace,0.652835,benign,0.918896,benign,0.264094,benign
+9,,INVALID input (empty),False,empty,0.723709,malicious,0.882089,benign,0.881892,malicious
+10,example.com,no scheme (http:// is prepended),True,,0.961527,malicious,0.627614,benign,0.692307,benign

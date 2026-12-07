@@ -1,0 +1,21 @@
+{
+  "run_id": "urlnet_pwcnn__random__seed42",
+  "seed": 42,
+  "best_epoch": 5,
+  "best_val_loss": 0.06820886413774471,
+  "epochs_run": 5,
+  "train_seconds": 2014.6,
+  "parameters": {
+    "total": 2824226,
+    "trainable": 2824226,
+    "embedding": 763584,
+    "non_embedding": 2060642
+  },
+  "vocab_sizes": {
+    "chars": 107,
+    "words": 23648
+  },
+  "device": "cpu",
+  "checkpoint": "C:\\Users\\DELL\\OneDrive\\Documents\\ChatGPT\\malicious-url-detection\\models\\checkpoints\\urlnet_pwcnn__random__seed42\\model.pt",
+  "checkpoint_mb": 11.273
+}

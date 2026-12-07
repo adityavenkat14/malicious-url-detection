@@ -1,0 +1,7 @@
+{
+  "run_id": "urlnet_pwcnn__domain__seed42",
+  "model": "urlnet_pwcnn",
+  "split_name": "domain_seed42",
+  "split_type": "domain",
+  "seed": 42
+}

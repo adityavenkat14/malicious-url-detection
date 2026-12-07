@@ -1,0 +1,7 @@
+﻿2026-12-03 17:50:22 | INFO | train | === urlnet_baseline__domain__seed13 | train 74124 / val 15975 / test 15787
+2026-12-03 17:50:31 | INFO | train.urlnet_baseline__domain__seed13 | run=urlnet_baseline__domain__seed13 device=cpu threads=2 model={'emb_mode': 5, 'emb_dim': 32, 'num_filters': 256, 'filter_sizes': [3, 4, 5, 6], 'dropout': 0.5, 'branch_dim': 512, 'branch_activation': 'none', 'hidden_sizes': [512, 256, 128], 'aggregator': 'sum', 'word_combine': 'add', 'masked_pooling': True}
+2026-12-03 17:50:50 | INFO | train.urlnet_baseline__domain__seed13 | vocab: 107 chars, 22394 words (min_word_freq=1) | encoding took 19.4s
+2026-12-03 17:50:51 | INFO | train.urlnet_baseline__domain__seed13 | parameters: {'total': 2759298, 'trainable': 2759298, 'embedding': 723456, 'non_embedding': 2035842}
+2026-12-03 17:52:41 | INFO | train.urlnet_baseline__domain__seed13 | epoch 1 step 100/580 loss 0.7561 acc 0.7344 (125 samples/s)
+2026-12-03 17:54:12 | INFO | train.urlnet_baseline__domain__seed13 | epoch 1 step 200/580 loss 0.4285 acc 0.9062 (133 samples/s)
+2026-12-03 17:55:22 | INFO | train.urlnet_baseline__domain__seed13 | epoch 1 step 300/580 loss 0.3054 acc 0.7891 (146 samples/s)

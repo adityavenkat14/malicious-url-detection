@@ -1,0 +1,7 @@
+{
+  "run_id": "urlnet_baseline__random__seed13",
+  "model": "urlnet_baseline",
+  "split_name": "random_seed13",
+  "split_type": "random",
+  "seed": 13
+}
